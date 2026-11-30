@@ -9,7 +9,14 @@ unless you choose a cloud model.
 - **Web research goes direct by default.** Turn on **Through Tor** for the private route. It never falls back to direct.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
-The latest version is **1.1.65**.
+The latest version is **1.1.66**.
+
+## New in 1.1.66
+
+- **Computer use that gets further:** Settings pages scroll, folder pickers show their folders, File Explorer's Go button and right-click menus work, a file is selected instead of opened, and a covered button is pressed instead of missed.
+- **Revert one file:** In Code's Changes panel, revert one file an OpenCode turn changed, and redo it, without undoing the whole turn. A file it would remove goes to the Recycle Bin.
+- **Quicker notices:** Notices leave on their own within seconds, and a stopped engine is said only once. What a model can see is called Vision everywhere.
+- **About seventy fixes:** Fixes from four reviews: Canvas saves that survive a lost reply, Design's AI tools on the full picture, the phone keeping up after edits, a full Imagine queue that says so, and an audio button that fits its card.
 
 ## New in 1.1.65
 
@@ -599,7 +606,7 @@ Older versions' notes are on the [Releases](https://github.com/griffin300/foldma
 
 ## Install
 
-1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.65.exe` under **Assets**.
+1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.66.exe` under **Assets**.
 2. Run it. Foldmate isn't code-signed yet, so Windows may stop it:
    - **"Windows protected your PC"** (SmartScreen): click **More info**, then **Run anyway**.
    - **Smart App Control** (on some new Windows 11 PCs): it blocks apps that aren't signed and doesn't offer
@@ -659,7 +666,7 @@ Foldmate checks this page for new versions directly, not through Tor. Only relea
 install, and each file is checked before it's used. When an update is available, a small arrow appears next to
 Foldmate's name in the sidebar. Choose it to download the update, then choose **Restart to update**.
 
-From 0.4.0 on, most updates download only the files that changed. 1.1.65 is one of those: from 1.1.64 or 1.1.63 it's a small download (about 29.3 MB).
+From 0.4.0 on, most updates download only the files that changed. 1.1.66 is one of those: from 1.1.65, 1.1.64 or 1.1.63 it's a small download (about 29.4 MB).
 From an older version, the update downloads the full installer (about 0.90 GB).
 
 ## Asking before it acts
