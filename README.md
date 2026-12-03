@@ -9,7 +9,15 @@ unless you choose a cloud model.
 - **Web research goes direct by default.** Turn on **Through Tor** for the private route. It never falls back to direct.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
-The latest version is **1.1.69**.
+The latest version is **1.1.70**.
+
+## New in 1.1.70
+
+- **Web search works again:** The private web service that searches and reads pages starts with Foldmate again. Since 1.1.68 a fault kept its health check from passing, so Foldmate never opened it.
+- **3D in Imagine:** Tools, then 3D, shows your 3D models and phone scans, fixes them for printing and exports STL, 3MF, OBJ, PLY or GLB. Make a model from words or a picture with Hunyuan 3D, TRELLIS and others through your fal.ai account.
+- **Answers in one tap:** When a model asks you to choose, its answers are a list: press one or its number, or type your own.
+- **Newer engines:** Code runs OpenCode 2.4.4: steer a task with a message while it runs, and work it starts in the background is followed to the end. Strata v0.2.24 adds new engines and Ornith-1.5 35B, and videos export with FFmpeg 9.1.
+- **Smaller fixes:** One tray icon, your phone no longer shows a reply's thinking as its text, calls answer without thinking first, File Explorer opens at the folder you name, and computer use spends fewer steps.
 
 ## New in 1.1.69
 
@@ -628,7 +636,7 @@ Older versions' notes are on the [Releases](https://github.com/griffin300/foldma
 
 ## Install
 
-1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.69.exe` under **Assets**.
+1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.70.exe` under **Assets**.
 2. Run it. Foldmate isn't code-signed yet, so Windows may stop it:
    - **"Windows protected your PC"** (SmartScreen): click **More info**, then **Run anyway**.
    - **Smart App Control** (on some new Windows 11 PCs): it blocks apps that aren't signed and doesn't offer
@@ -688,8 +696,8 @@ Foldmate checks this page for new versions directly, not through Tor. Only relea
 install, and each file is checked before it's used. When an update is available, a small arrow appears next to
 Foldmate's name in the sidebar. Choose it to download the update, then choose **Restart to update**.
 
-From 0.4.0 on, most updates download only the files that changed. 1.1.69 isn't one of those: every version
-downloads the full installer (about 0.90 GB) to update.
+From 0.4.0 on, most updates download only the files that changed. 1.1.70 isn't one of those: every version
+downloads the full installer (about 0.91 GB) to update.
 
 ## Asking before it acts
 
