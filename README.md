@@ -9,7 +9,14 @@ unless you choose a cloud model.
 - **Web research goes direct by default.** Turn on **Through Tor** for the private route. It never falls back to direct.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
-The latest version is **1.1.68**.
+The latest version is **1.1.69**.
+
+## New in 1.1.69
+
+- **Smoother while it works:** Sending a message or finishing an answer no longer makes the window or your phone wait while the chat is saved, and a finished answer is saved at once.
+- **Voice mode, your way:** Choose the voice engine and the voice in Voice mode, and hear it first. With your camera or screen shared, each thing you say sends one picture, and a Strata model's thinking is no longer read aloud.
+- **Photos and clips from your phone:** Your phone's camera photos are no longer refused for their size. In Video mode, an upscaled phone clip keeps its sound and a clip recorded in HDR keeps its colours.
+- **Quicker computer use, clearer downloads:** Sums are typed into Calculator in one go and folders open in one step. A download in the browser says when it is a program, and the private Tor browser says when it can't download.
 
 ## New in 1.1.68
 
@@ -621,7 +628,7 @@ Older versions' notes are on the [Releases](https://github.com/griffin300/foldma
 
 ## Install
 
-1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.68.exe` under **Assets**.
+1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.69.exe` under **Assets**.
 2. Run it. Foldmate isn't code-signed yet, so Windows may stop it:
    - **"Windows protected your PC"** (SmartScreen): click **More info**, then **Run anyway**.
    - **Smart App Control** (on some new Windows 11 PCs): it blocks apps that aren't signed and doesn't offer
@@ -681,7 +688,7 @@ Foldmate checks this page for new versions directly, not through Tor. Only relea
 install, and each file is checked before it's used. When an update is available, a small arrow appears next to
 Foldmate's name in the sidebar. Choose it to download the update, then choose **Restart to update**.
 
-From 0.4.0 on, most updates download only the files that changed. 1.1.68 isn't one of those: every version
+From 0.4.0 on, most updates download only the files that changed. 1.1.69 isn't one of those: every version
 downloads the full installer (about 0.90 GB) to update.
 
 ## Asking before it acts
