@@ -9,7 +9,15 @@ unless you choose a cloud model.
 - **Web research goes direct by default.** Turn on **Through Tor** for the private route. It never falls back to direct.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
-The latest version is **1.1.70**.
+The latest version is **1.1.71**.
+
+## New in 1.1.71
+
+- **3D models made on your PC:** TRELLIS.2 now runs on your graphics card: in Imagine's 3D tools, make a textured 3D model from a picture with nothing sent online. The Code tab's 3D tool uses it too, from a picture you paste, and your chat model makes room if needed.
+- **A Code tab that checks its work:** A right sidebar shows each task's connections, helpers, steps and changed files. The Code tab looks at its own pages before it finishes, says what a make tool needs set up, and adds three.js with its add-ons offline in one click.
+- **Smarter web research:** The chat model opens a page it can't read in its own private browser and uses it for sites it must click through, and each search asks Google once instead of up to three times, so good results last longer.
+- **Autotune:** In Audio's AI tools, record or choose a vocal and tune it to its key in one click. Set the strength, key and scale, and compare before and after, with your backing track if you have one.
+- **More tools and fixes:** One browser for voice models in Models and Imagine's Speech, a choice of upscaler in Imagine, terrain tiles and sky faces for game engines, every MCP tool on from the start, full-size phone photos, and long Code tasks that keep going.
 
 ## New in 1.1.70
 
@@ -636,7 +644,7 @@ Older versions' notes are on the [Releases](https://github.com/griffin300/foldma
 
 ## Install
 
-1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.70.exe` under **Assets**.
+1. Open the **latest release** on this page and download `Foldmate-Setup-1.1.71.exe` under **Assets**.
 2. Run it. Foldmate isn't code-signed yet, so Windows may stop it:
    - **"Windows protected your PC"** (SmartScreen): click **More info**, then **Run anyway**.
    - **Smart App Control** (on some new Windows 11 PCs): it blocks apps that aren't signed and doesn't offer
@@ -696,7 +704,7 @@ Foldmate checks this page for new versions directly, not through Tor. Only relea
 install, and each file is checked before it's used. When an update is available, a small arrow appears next to
 Foldmate's name in the sidebar. Choose it to download the update, then choose **Restart to update**.
 
-From 0.4.0 on, most updates download only the files that changed. 1.1.70 isn't one of those: every version
+From 0.4.0 on, most updates download only the files that changed. 1.1.71 isn't one of those: every version
 downloads the full installer (about 0.91 GB) to update.
 
 ## Asking before it acts
