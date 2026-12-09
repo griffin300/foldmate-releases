@@ -1,4 +1,4 @@
-# Foldmate (Windows, with a Mac preview)
+﻿# Foldmate (Windows, with a Mac preview)
 
 Foldmate runs AI models on your own PC. You don't need an account, and your chats stay on your computer
 unless you choose a cloud model.
@@ -10,6 +10,18 @@ unless you choose a cloud model.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
 The latest version is **1.1.76**.
+
+## Foldmate for iPhone and iPad
+
+The iPhone and iPad app is on the App Store: https://apps.apple.com/us/app/foldmate/id6829713143
+
+It runs open models on the phone, and pairs with Foldmate on your Windows PC so you can chat with its models, watch its screen, and approve or deny what its assistant wants to do. No account, no analytics, no ads. See [docs/ABOUT.md](docs/ABOUT.md) for the full description.
+
+| Agent at work | Remote home | Phone actions | On-device model download |
+|---|---|---|---|
+| ![](docs/screenshots/foldmate-appstore-iphone-01-agent-at-work.png) | ![](docs/screenshots/foldmate-appstore-iphone-02-remote-home.png) | ![](docs/screenshots/foldmate-appstore-iphone-03-phone-action-demo.png) | ![](docs/screenshots/foldmate-appstore-iphone-04-download-demo.png) |
+
+Screenshots are from the App Store listing.
 
 ## New in 1.1.76
 
