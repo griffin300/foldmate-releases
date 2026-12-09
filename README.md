@@ -1,4 +1,4 @@
-﻿# Foldmate (Windows, with a Mac preview)
+# Foldmate (Windows, with a Mac preview)
 
 Foldmate runs AI models on your own PC. You don't need an account, and your chats stay on your computer
 unless you choose a cloud model.

@@ -1,4 +1,4 @@
-﻿# Foldmate
+# Foldmate
 
 **Your AI, on your PC, with your phone as the remote.**
 
