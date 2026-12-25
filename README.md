@@ -9,19 +9,17 @@ unless you choose a cloud model.
 - **Web research goes direct by default.** Turn on **Through Tor** for the private route. It never falls back to direct.
 - **You decide what it may do.** Each chat has an approval mode: Ask every time, Approve for me, or Full access.
 
-The latest version is **1.1.76**.
+The latest version is **1.1.77**.
 
-## Foldmate for iPhone and iPad
+## New in 1.1.77
 
-The iPhone and iPad app is on the App Store: https://apps.apple.com/us/app/foldmate/id6829713143
+- **Bigger, smarter models:** Strata now comes with Foldmate and runs models larger than your graphics card. Look for the green Strata label in Models. 32 GB of RAM or more is recommended.
+- **A new Imagine:** Pick local or cloud models in one place, choose between far more tools for images, video and sound, and keep what's yours in a private, encrypted folder.
+- **Faster web search:** Searching the web is quicker and needs no setup, directly or over Tor.
+- **Natural voices, ready to use:** Foldmate reads aloud in natural voices that run on your processor. Nothing to choose or set up.
+- **Faster start, hundreds of fixes:** Foldmate opens sooner, keeps your chats through a crash and loads more models. The terms have changed, so it asks you to agree once more.
 
-It runs open models on the phone, and pairs with Foldmate on your Windows PC so you can chat with its models, watch its screen, and approve or deny what its assistant wants to do. No account, no analytics, no ads. See [docs/ABOUT.md](docs/ABOUT.md) for the full description.
-
-| Agent at work | Remote home | Phone actions | On-device model download |
-|---|---|---|---|
-| ![](docs/screenshots/foldmate-appstore-iphone-01-agent-at-work.png) | ![](docs/screenshots/foldmate-appstore-iphone-02-remote-home.png) | ![](docs/screenshots/foldmate-appstore-iphone-03-phone-action-demo.png) | ![](docs/screenshots/foldmate-appstore-iphone-04-download-demo.png) |
-
-Screenshots are from the App Store listing.
+This update is the full installer for everyone (766 MB). The next ones are small downloads again.
 
 ## New in 1.1.76
 
